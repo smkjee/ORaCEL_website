@@ -658,7 +658,7 @@ h1 > *, h2 > *, h3 > *, .site-brand b, .footer-brand strong { font-family: inher
     html { scroll-padding-top: 60px; }
 }
 
-/* Show more of the molecular artwork without stretching the 1500px source on wide screens. */
+/* Show more of the molecular artwork without stretching the source on wide screens. */
 header {
     --banner-height: clamp(250px,24vw,300px);
     height: calc(var(--banner-height) + 56px);

@@ -11,15 +11,15 @@
     <header>
         <div class="blackThick"></div>
         <div class="headerImage">
-            <img src="../images/mainBanner.jpeg" alt="">
-            <h1><b>OR</b>ganic <b>a</b>nd <b>C</b>arbon <b>E</b>lectronics <b>L</b>aboratories</h1>
+            <img src="../images/web/mainbanner-f45464-1280.webp" srcset="../images/web/mainbanner-f45464-640.webp 640w, ../images/web/mainbanner-f45464-1280.webp 1280w, ../images/web/mainbanner-f45464-1500.webp 1500w" sizes="100vw" alt="" width="1500" height="844" loading="eager" decoding="async">
+            <div class="site-brand"><b>OR</b>ganic <b>a</b>nd <b>C</b>arbon <b>E</b>lectronics <b>L</b>aboratories</div>
         </div>
-        <img class="headerLogo" src="../images/ncstate_logo.png" alt="">
+        <img class="headerLogo" src="../images/ncstate_logo.png" alt="NC State University" width="540" height="260" loading="eager" decoding="async">
         <nav>
             <div class="hiddenMenu">
-                <button id="menuOpen"><img src="../images/menu_img.png" alt="" class="dots"></button>
-                <div class="menus">
-                    <button id="menuClose"><img src="../images/close.png" alt="" class="closeMenu"></button>
+                <button id="menuOpen" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-navigation"><img src="../images/menu_img.png" alt="" class="dots" width="24" height="24" loading="eager" decoding="async"></button>
+                <div class="menus" id="mobile-navigation" inert>
+                    <button id="menuClose" type="button" aria-label="Close navigation"><img src="../images/close.png" alt="" class="closeMenu" width="1000" height="1000" loading="eager" decoding="async"></button>
                     <ul>
                         <li><a class="inactive" href="../index.html">Home</a></li>
                         <!-- <li><a class="inactive" href="about.html">About</a></li> -->
@@ -27,7 +27,8 @@
                         <li><a class="inactive" href="people.html">People</a></li>
                         <li><a class="inactive" href="research.html">Research</a></li>
                         <li><a class="inactive" href="outreach.html">Outreach</a></li>
-                        <li><a class="active" href="facilities.html">Facilities</a></li>
+                        <li><a class="active" aria-current="page" href="facilities.html">Facilities</a></li>
+                        <li><a class="inactive" href="service-center.html">Service Center</a></li>
                     </ul>
                 </div>
             </div>
@@ -36,13 +37,11 @@
                 <!-- <li><a class="inactive" href="about.html">About</a></li> -->
                 <!-- <li><a class="inactive" href="news.html">News</a></li> -->
                 <li><a class="inactive" href="people.html">People</a></li>
-                <li><a id="reDrop" class="inactive" href="research.html">Research</a></li>
+                <li><a class="inactive" href="research.html">Research</a></li>
                 <li><a class="inactive" href="outreach.html">Outreach</a></li>
-                <li><a class="active" href="facilities.html">Facilities</a></li>
+                <li><a class="active" aria-current="page" href="facilities.html">Facilities</a></li>
+                <li><a class="inactive" href="service-center.html">Service Center</a></li>
             </ul>
-            <div class="reDropDiv" id="reDropDiv">
-                <h3><a href="#">Publications</a></h3>
-            </div>
             <div class="redLine"></div>
         </nav>
         
@@ -52,38 +51,228 @@
         <div class="orangeLine"></div>
 
         <h4>ORaCEL encompasses several shared laboratories for research activities in organic electronics spanning Physics, Chemistry, Mechanical Engineering, Electrical Engineering, and Materials Science and Engineering, with a wide variety of processing and characterization equipment.</h4>
-        <a class="takeAtour" href="https://my.matterport.com/show/?m=J7WeZYuups1">Click Here to take a tour of our lab! &nbsp; &rarr;</a>
 
-        <div class="cont1">
+        <a class="takeAtour" href="https://my.matterport.com/show/?m=J7WeZYuups1">Click here to take a tour of our shared Facilities &nbsp; &rarr;</a>
 
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/facilities/Glove-box.jpg" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a">Glove Boxes</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>Nitrogen-filled glove boxes, equipped with a spin-coater, a metal/oxide/organic thermal vacuum evaporation system, as well as a photovoltaic characterization set up. An A.M. 1.5G simulated solar light is coupled into the glove box from an Oriel solar simulator (Oriel Sol3A Class AAA) to characterize the current-voltage characteristics of organic solar cells (OPVs). Similarly, the glove box OPV measurement system is capable of characterizing an external quantum efficiency of solar cells. There also glove boxes equipped with facilities for fabrication and testing of perovskite-based electronic devices, including solar cells and, spintronic devices.</p>
-                </div>
+        <nav class="facility-jump" aria-label="Facility categories">
+            <a href="#fabrication">Fabrication and Processing</a>
+            <a href="#structural-thermal">Structural and Thermal Characterization</a>
+            <a href="#optical-electronic">Optical and Electronic Characterization</a>
+            <a href="#magnetism-spintronics">Magnetism and Spintronics</a>
+        </nav>
+        <div class="facility-catalog">
+        <section class="facility-section" id="fabrication" aria-labelledby="fabrication-title">
+            <h2 id="fabrication-title">Fabrication and Processing</h2>
+            <div class="instrument-grid">
+                <article class="instrument-card" id="glove-boxes">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-film-deposition-and-device-prep-gb-8f1fde-960.webp" srcset="../images/web/instrument-pics-film-deposition-and-device-prep-gb-8f1fde-480.webp 480w, ../images/web/instrument-pics-film-deposition-and-device-prep-gb-8f1fde-960.webp 960w, ../images/web/instrument-pics-film-deposition-and-device-prep-gb-8f1fde-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Glove Boxes" width="4640" height="4640" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Glove Boxes</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            <span class="instrument-service">Service Center</span>
+                        </summary>
+                        <div class="instrument-description"><p>The MBRAUN glove boxes provide a nitrogen atmosphere for processing air-sensitive materials. Researchers can spin-coat thin films, deposit electrodes by thermal evaporation and test photovoltaic devices without exposing samples to ambient air. Other glove box setups support perovskite and spintronic device fabrication.</p>
+                    <p><a href="service-center.html#glove-box">Service Center: Glove Box Facility &rarr;</a></p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="molecular-beam-deposition">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-organic-deposition-dougherty-32446b-960.webp" srcset="../images/web/instrument-pics-organic-deposition-dougherty-32446b-480.webp 480w, ../images/web/instrument-pics-organic-deposition-dougherty-32446b-960.webp 960w, ../images/web/instrument-pics-organic-deposition-dougherty-32446b-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Organic Molecular Beam Deposition" width="4640" height="4640" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Organic Molecular Beam Deposition</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>Two high-vacuum chambers operate at approximately 10<sup>−7</sup> Torr for organic thin-film growth. A heated crucible sublimes the source material, and a shutter controls when the substrate is exposed to the molecular beam. A quartz crystal microbalance monitors the deposition rate.</p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="slot-die-coater">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-fom-7d2010-960.webp" srcset="../images/web/instrument-pics-fom-7d2010-480.webp 480w, ../images/web/instrument-pics-fom-7d2010-960.webp 960w, ../images/web/instrument-pics-fom-7d2010-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="FOM Slot-Die Coater" width="2730" height="2730" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">FOM Slot-Die Coater</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>The FOM Technologies slot-die coater deposits a continuous layer of ink on a moving substrate. Researchers can vary the ink flow rate, coating speed and substrate temperature to study how processing conditions affect film thickness and uniformity in organic solar cells.</p>
+                    <ul>
+                        <li>Slot-die head width: 50 mm</li>
+                        <li>Shim thickness: 100 μm</li>
+                        <li>Stage speed: 100 μm/s – 50 mm/s</li>
+                        <li>Syringe speed: 12 μm/s – 5 mm/s</li>
+                        <li>Maximum coating length: 100 mm</li>
+                        <li>Maximum hotplate temperature: 120 °C.</li>
+                    </ul></div>
+                    </details>
+                </article>
             </div>
-
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/facilities/Glove-box.jpg" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a">Organic Molecular Beam Deposition</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>We operate two chambers for molecular beam deposition of organic molecules. Each is equipped with a turbo pump to facilitate molecular sublimation under pressure around 10^-7 Torr. The organic molecules are heated in a crucible wrapped by a tungsten wire that is powered by an external power source, while the desired substrate is positioned above the source. Flux is controlled by a manual shutter and monitored during deposition by a quartz crystal microbalance.</p>
-                </div>
+        </section>
+        <section class="facility-section" id="structural-thermal" aria-labelledby="structural-thermal-title">
+            <h2 id="structural-thermal-title">Structural and Thermal Characterization</h2>
+            <div class="instrument-grid">
+                <article class="instrument-card" id="xeuss">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-in-house-saxswaxs-xeuss-f6eaa7-960.webp" srcset="../images/web/instrument-pics-in-house-saxswaxs-xeuss-f6eaa7-480.webp 480w, ../images/web/instrument-pics-in-house-saxswaxs-xeuss-f6eaa7-960.webp 960w, ../images/web/instrument-pics-in-house-saxswaxs-xeuss-f6eaa7-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Xenocs Xeuss 3.0 SAXS/WAXS" width="2774" height="2382" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Xenocs Xeuss 3.0 SAXS/WAXS</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            <span class="instrument-service">Service Center</span>
+                        </summary>
+                        <div class="instrument-description"><p>The Xenocs Xeuss 3.0 uses small- and wide-angle X-ray scattering to probe nanoscale structure and molecular packing. Transmission measurements characterize bulk samples, while grazing-incidence measurements reveal how ordered domains are oriented relative to a thin film’s surface.</p>
+                    <p><a href="service-center.html#xeuss">Service Center: Xeuss 3.0 &rarr;</a></p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="afm">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-afm-7c87f4-960.webp" srcset="../images/web/instrument-pics-afm-7c87f4-480.webp 480w, ../images/web/instrument-pics-afm-7c87f4-960.webp 960w, ../images/web/instrument-pics-afm-7c87f4-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Atomic Force Microscopy (AFM)" width="2992" height="2992" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Atomic Force Microscopy (AFM)</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>The Asylum Research MFP-3D-BIO maps surface topography and roughness over scan widths of approximately 1–90 µm. Contact and intermittent-contact imaging reveal thin-film morphology. Conductive AFM and Kelvin probe force microscopy map local current and surface potential. Electrostatic and magnetic force imaging are also available.</p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="flash-dsc">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-flash-dsc-cba300-960.webp" srcset="../images/web/instrument-pics-flash-dsc-cba300-480.webp 480w, ../images/web/instrument-pics-flash-dsc-cba300-960.webp 960w, ../images/web/instrument-pics-flash-dsc-cba300-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Flash Differential Scanning Calorimetry" width="4627" height="4627" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Flash Differential Scanning Calorimetry</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>The METTLER TOLEDO Flash DSC rapidly heats and cools small samples to study transitions that occur too quickly for conventional calorimetry. Varying the cooling rate reveals how thermal history affects polymer crystallization and how crystals reorganize during reheating.</p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="discovery-dsc">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-dsc-040058-960.webp" srcset="../images/web/instrument-pics-dsc-040058-480.webp 480w, ../images/web/instrument-pics-dsc-040058-960.webp 960w, ../images/web/instrument-pics-dsc-040058-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="TA Instruments Discovery DSC" width="4640" height="4640" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">TA Instruments Discovery DSC</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>The TA Instruments Discovery differential scanning calorimeter measures heat flow as a sample is heated or cooled. Researchers use it to identify glass transitions, melting and crystallization, quantify transition enthalpies and compare the effects of processing or annealing on thermal behavior.</p></div>
+                    </details>
+                </article>
             </div>
-
-
-            <div class="facpack">
+        </section>
+        <section class="facility-section" id="optical-electronic" aria-labelledby="optical-electronic-title">
+            <h2 id="optical-electronic-title">Optical and Electronic Characterization</h2>
+            <div class="instrument-grid">
+                <article class="instrument-card" id="uv-vis-pl">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-uvvis-991843-960.webp" srcset="../images/web/instrument-pics-uvvis-991843-480.webp 480w, ../images/web/instrument-pics-uvvis-991843-960.webp 960w, ../images/web/instrument-pics-uvvis-991843-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="UV–Vis Absorption and Photoluminescence" width="4460" height="4460" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">UV–Vis Absorption and Photoluminescence</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>The Agilent Cary 60 measures absorption from 200 to 1100 nm in solutions and thin films at controlled temperatures. The Edinburgh Instruments F900 records steady-state photoluminescence from 400 to 1700 nm, allowing researchers to compare emission spectra at different excitation wavelengths.</p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="ellipsometry">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-vase-b032f7-960.webp" srcset="../images/web/instrument-pics-vase-b032f7-480.webp 480w, ../images/web/instrument-pics-vase-b032f7-960.webp 960w, ../images/web/instrument-pics-vase-b032f7-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Variable-Angle Spectroscopic Ellipsometry" width="4660" height="4660" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Variable-Angle Spectroscopic Ellipsometry</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>The J.A. Woollam M-2000 measures changes in light polarization upon reflection from a film over 193–1690 nm. Optical modeling yields film thickness, refractive index and extinction coefficient. A custom heating stage and blade coater allow researchers to follow film formation as the solvent evaporates.</p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="paios">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-paios-7d7988-960.webp" srcset="../images/web/instrument-pics-paios-7d7988-480.webp 480w, ../images/web/instrument-pics-paios-7d7988-960.webp 960w, ../images/web/instrument-pics-paios-7d7988-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Solar Cell and LED Characterization (PAIOS)" width="4660" height="4660" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Solar Cell and LED Characterization (PAIOS)</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>The Fluxim PAIOS combines electrical and optical measurements on solar cells and light-emitting diodes. Researchers can compare current–voltage curves and transient responses to study charge transport and recombination in organic, perovskite and quantum-dot devices.</p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="photovoltaic-characterization">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-pv-measurement-setup-5ff18f-960.webp" srcset="../images/web/instrument-pics-pv-measurement-setup-5ff18f-480.webp 480w, ../images/web/instrument-pics-pv-measurement-setup-5ff18f-960.webp 960w, ../images/web/instrument-pics-pv-measurement-setup-5ff18f-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Photovoltaic Characterization" width="3756" height="3756" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Photovoltaic Characterization</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>A Newport Oriel Sol3A Class AAA solar simulator provides AM 1.5G illumination for current–voltage measurements inside the glove box. A variable aperture adjusts the intensity from 0.1 to 1 sun. External quantum efficiency (EQE) measurements show how the solar cell responds at each wavelength.</p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="ups">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-ups-4a620a-960.webp" srcset="../images/web/instrument-pics-ups-4a620a-480.webp 480w, ../images/web/instrument-pics-ups-4a620a-960.webp 960w, ../images/web/instrument-pics-ups-4a620a-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Ultraviolet Photoelectron Spectroscopy (UPS)" width="2878" height="2894" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Ultraviolet Photoelectron Spectroscopy (UPS)</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>An Omicron EA125 hemispherical analyzer measures the kinetic energies of electrons emitted from a surface under ultraviolet illumination. The secondary-electron cutoff yields the work function. Combining it with the onset of occupied states gives the ionization energy of a semiconductor film.</p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="janis">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-janis-f06737-960.webp" srcset="../images/web/instrument-pics-janis-f06737-480.webp 480w, ../images/web/instrument-pics-janis-f06737-960.webp 960w, ../images/web/instrument-pics-janis-f06737-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Janis Cryogenic Probe Station" width="2992" height="2992" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Janis Cryogenic Probe Station</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>The Janis CCR5 probe station uses four independently positioned electrical probes to measure charge transport in organic thin films and devices under high vacuum. A cryogen-free refrigerator cools the sample stage to temperatures as low as 5 K for temperature-dependent measurements.</p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="ultrafast-spectroscopy">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-ultrafast-spectroscopy-de1b9d-960.webp" srcset="../images/web/instrument-pics-ultrafast-spectroscopy-de1b9d-480.webp 480w, ../images/web/instrument-pics-ultrafast-spectroscopy-de1b9d-960.webp 960w, ../images/web/instrument-pics-ultrafast-spectroscopy-de1b9d-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Ultrafast Spectroscopy and Microscopy" width="4640" height="4640" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Ultrafast Spectroscopy and Microscopy</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>A Ti:sapphire laser drives time-resolved second-harmonic generation (TR-SHG) measurements of photoexcited interfaces. The setup combines a tunable 500–750 nm pump with an 800 nm probe. It also supports pump–probe measurements in transmission and reflection, along with transient absorption microscopy.</p></div>
+                    </details>
+                </article>
+            </div>
+        </section>
+        <section class="facility-section" id="magnetism-spintronics" aria-labelledby="magnetism-spintronics-title">
+            <h2 id="magnetism-spintronics-title">Magnetism and Spintronics</h2>
+            <div class="instrument-grid">
+                <article class="instrument-card" id="vector-magnet">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-3d-vector-superconducting-magnet-and-optical-system-f77cd1-960.webp" srcset="../images/web/instrument-pics-3d-vector-superconducting-magnet-and-optical-system-f77cd1-480.webp 480w, ../images/web/instrument-pics-3d-vector-superconducting-magnet-and-optical-system-f77cd1-960.webp 960w, ../images/web/instrument-pics-3d-vector-superconducting-magnet-and-optical-system-f77cd1-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="3D Vector Magnet and Optical Spectroscopy" width="4284" height="4284" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">3D Vector Magnet and Optical Spectroscopy</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>The superconducting magnet provides fields up to ±6 T along the z-axis or a 1 T field in any direction. Researchers can vary the sample temperature from 1.8 to 300 K and measure spin transport, luminescence and magneto-optical responses as a function of field orientation.</p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="sagnac">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-sagnac-e013e2-960.webp" srcset="../images/web/instrument-pics-sagnac-e013e2-480.webp 480w, ../images/web/instrument-pics-sagnac-e013e2-960.webp 960w, ../images/web/instrument-pics-sagnac-e013e2-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Home-Built Sagnac Interferometer" width="2697" height="2697" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Home-Built Sagnac Interferometer</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>The fiber-optic Sagnac interferometer measures tiny rotations of light polarization upon reflection from a sample. Two beams travel along the same path in opposite directions, suppressing reciprocal optical effects and revealing magneto-optical Kerr rotation in thin films and unconventional superconductors.</p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="st-fmr">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-stfmr-edit4-1d6fc1-960.webp" srcset="../images/web/instrument-pics-stfmr-edit4-1d6fc1-480.webp 480w, ../images/web/instrument-pics-stfmr-edit4-1d6fc1-960.webp 960w, ../images/web/instrument-pics-stfmr-edit4-1d6fc1-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Spin-Torque Ferromagnetic Resonance (ST-FMR)" width="1800" height="1800" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Spin-Torque Ferromagnetic Resonance (ST-FMR)</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>A radio-frequency current drives magnetization precession in a patterned device. The resulting mixing voltage peaks or changes sign near resonance. Analysis of the voltage line shape helps quantify the torques that an electrical current exerts on the magnetic layer.</p></div>
+                    </details>
+                </article>
+                <article class="instrument-card" id="vna-fmr">
+                    <details>
+                        <summary>
+                            <span class="instrument-photo"><img src="../images/web/instrument-pics-vna-fmr-170-3-b8a6c5-960.webp" srcset="../images/web/instrument-pics-vna-fmr-170-3-b8a6c5-480.webp 480w, ../images/web/instrument-pics-vna-fmr-170-3-b8a6c5-960.webp 960w, ../images/web/instrument-pics-vna-fmr-170-3-b8a6c5-1440.webp 1440w" sizes="(max-width: 570px) 92vw, (max-width: 900px) 46vw, 390px" alt="Vector Network Analyzer Ferromagnetic Resonance (VNA-FMR)" width="3834" height="3834" loading="lazy" decoding="async"></span>
+                            <span class="instrument-heading"><span class="instrument-title">Vector Network Analyzer Ferromagnetic Resonance (VNA-FMR)</span><span class="instrument-expand" aria-hidden="true"></span></span>
+                            
+                        </summary>
+                        <div class="instrument-description"><p>A vector network analyzer measures how a magnetic thin film affects microwave transmission as the applied field and frequency change. The resonance position reveals effective magnetization and magnetic anisotropy, while the frequency dependence of the linewidth gives the Gilbert damping parameter.</p></div>
+                    </details>
+                </article>
+            </div>
+        </section>
+        </div>
+        <!--             <div class="facpack">
                 <div class="imgtab">
                     <img src="../images/ImgUnavailable.png" alt="">
                     <div class="txtbox">
@@ -100,10 +289,8 @@
                         <li>and adjustable blade height.</li>
                     </ul>
                 </div>
-            </div>
-
-
-            <div class="facpack">
+            </div> -->
+        <!--             <div class="facpack">
                 <div class="imgtab">
                     <img src="../images/facilities/Wire-bar-coater.jpg" alt="">
                     <div class="txtbox">
@@ -119,9 +306,8 @@
                         <li>Wire diameter of the bar: > 4 μm</li>
                     </ul>
                 </div>
-            </div>
-
-            <div class="facpack">
+            </div> -->
+        <!--             <div class="facpack">
                 <div class="imgtab">
                     <img src="../images/ImgUnavailable.png" alt="">
                     <div class="txtbox">
@@ -137,9 +323,8 @@
                         <li>Max Build Size: 51.8 mm × 29.2 mm × 75 mm</li>
                     </ul>
                 </div>
-            </div>
-
-            <div class="facpack">
+            </div> -->
+        <!--             <div class="facpack">
                 <div class="imgtab">
                     <img src="../images/ImgUnavailable.png" alt="">
                     <div class="txtbox">
@@ -156,10 +341,8 @@
                         <li>Sample weight: < 150 g</li>
                     </ul>
                 </div>
-            </div>
-
-
-            <div class="facpack">
+            </div> -->
+        <!--             <div class="facpack">
                 <div class="imgtab">
                     <img src="../images/ImgUnavailable.png" alt="">
                     <div class="txtbox">
@@ -178,36 +361,8 @@
                         <li>Maximum hotplate temperature: 120 °C.</li>
                     </ul>
                 </div>
-            </div>
-
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/facilities/PV-characterization.jpg" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a">Photovoltaic Characterization Facility</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>An A.M. 1.5G simulated solar light is coupled into the glove box from an Oriel solar simulator (<a href="https://www.newport.com/Oriel-Sol3A-Class-AAA-Solar-Simulators/842468/1033/info.aspx">Oriel Sol3A Class AAA</a>) to characterize the current-voltage characteristics of organic solar cells (OPVs). The Oriel Sol3A simulators is certified to IEC 60904-9 Edition 2 (2007), JIS C 8912, and ASTM E 927-05 standards for Spectral Match, Non-Uniformity of Irradiance, and Temporal Instability of Irradiance. A Variable aperture accessory provides user the ability to vary the illumination without adjusting the power supply. The range of attenuation is infinitely variable from 0.1 – 1 Sun.</p>
-                </div>
-            </div>
-
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/facilities/UV-Vis.jpg" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a">UV-Vis and Infrared Spectroscopy</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>Agilent UV-spectrophotometer from Varian is used for the ground state absorption measurement in the spectral range 200-1100 nm. Temperature dependent UV-Vis (77-393 K for solution samples and 293-393 K for thin film samples can be carried out using this set up.
-The steady state photoluminescence (PL) spectra (77 K to room temperature) in the UV-NIR spectral are recorded using an Edinburgh Luminescence Spectrometer (Model: F900) equipped with a xenon lamp (Xe 900, xenon arc lamp that emits continuous radiation from 230 nm to 2600 nm). The samples can be excited with wavelength of interest and the emitted PL was detected using the photomultiplier tube (PMT). This set up can also be used to performed excitation dependence photoluminescence spectrum. We can measure the PL spectra from 400 nm to 1700 nm using this setup.</p>
-                </div>
-            </div>
-
-            <div class="facpack">
+            </div> -->
+        <!-- <div class="facpack">
                 <div class="imgtab">
                     <img src="../images/facilities/2PPE.jpg" alt="">
                     <div class="txtbox">
@@ -216,81 +371,10 @@ The steady state photoluminescence (PL) spectra (77 K to room temperature) in th
                     </div>
                 </div>
                 <div class="slide-txtbox">
-                    <p>Time and angle resolved photoemission spectroscopy (trARPES) uniquely combines the power of ultrafast lasers and photoemission spectroscopy in order to directly probe the excited states and nonequilibrium dynamics of materials. A low energy ‘pump’ pulse first excites the electrons into an excited state, followed by a ‘probe’ pulse which ejects the electrons from the material for measurement. Delaying the pump pulse with respect to the probe allows us to see snap shots of the electrons as they decay back to the ground state. Our 2D CCD detector allows us to also view the momentum dependence of these states and the decay that follows. This technique gives us deep insight into the scattering mechanisms which takes place in materials, which helps us to understand the transport that takes place in devices.</p>
+                    <p>Time- and angle-resolved photoemission spectroscopy (trARPES) combines ultrafast laser excitation with photoemission measurements to directly probe excited electronic states and nonequilibrium dynamics in materials. Using a 2D CCD detector, the system captures both energy and momentum-dependent behavior, providing insight into charge transport and scattering mechanisms.</p>
                 </div>
-            </div>
-
-
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/facilities/PAIOS.jpg" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a">All-in-one OPV and OLED Measurements (PAIOS)</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>Paios performs a large variety of electrical and optical characterizations on organic, perovskite and quantum-dot LEDs and solar cells with one click. Get consistent and precise measurement data, directly compare your results in the measurement software and speed up your<br>
-Compare the results from different devices directly in the software. Get highly consistent data. <br>
-Reliable and low-noise signals. High reproducibility. <br>
-Build a reproducible and reliable device database and store it in the Paios managing software.</p>
-                </div>
-            </div>
-
-
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/facilities/J2000-Elpisometer.jpg" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a">Variable Angle Spectroscopic Ellipsometer</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>This ellipsometer is used to analyze thin film structural and optical properties including thickness, segregation character of multicomponent films, and complex refractive indices. The instrument is equipped with a deuterium and halogen lamp providing a large optical range from 193 nm to 1690 nm. The instrument is equipped with optional focusing probes with beam diameter of 300 mm. The system is also equipped with a custom heating stage and blade coater. The blade coater enables in-situ characterization of film properties during solidification from solution. <br>
-Figure. <a href="https://www.jawoollam.com/products/vase-ellipsometer">J. A. Woollam M2000</a> variable angle spectroscopic ellipsometer with (a) custom heating stage for in-situ measurement, and (b) blade coater setup.</p>
-                </div>
-            </div>
-            
-
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/facilities/Flash-DSC.jpg" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a">Flash DSC – Flash Differential Scanning Calorimeter</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>Our <a href="http://us.mt.com/us/en/home/products/Laboratory_Analytics_Browse/TA_Family_Browse/Flash_DSC/FlashDSC1.tabs.documents.html">TOLEDO’s Flash DSC</a> is ideal for rapid-scanning. The instrument can analyze reorganization processes that were previously impossible to measure. The Flash DSC is the ideal complement to conventional DSC. <br>
-The ultra-high heating and cooling rates add a new dimension to the study of thermally induced physical transitions and chemical processes, for example, the crystallization and reorganization of polymers.</p>
-                </div>
-            </div>
-
-
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/facilities/DSC.jpg" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a">Discovery DSC from TA Instruments</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>This instrument:</p>
-                    <ul>
-                        <li>has a Fusion Cell™ with for unrivaled performance in baseline flatness, sensitivity, resolution, reproducibility, and reliability.</li>
-                        <li>provides exclusive T4P Tzero® heat flow technology for ultimate DSC performance and unique capability to conduct and store heat capacity measurements in a single run.</li>
-                        <li>has “app-style” touch screen puts instrument functionality simply One-Touch-Away.</li>
-                        <li>has reliable linear autosampler with programmable tray positions, most flexible programming of experiments, and automated calibration and verification routines.</li>
-                        <li>offers wide range of refrigerated cooling options .</li>
-                        <li>provides Tzero Press and Pans for fast, simple, and reproducible sample preparation.</li>
-                    </ul>
-                </div>
-            </div>
-
-
-            <div class="facpack">
+            </div> -->
+        <!-- <div class="facpack">
                 <div class="imgtab">
                     <img src="../images/facilities/XPS.jpg" alt="">
                     <div class="txtbox">
@@ -300,12 +384,12 @@ The ultra-high heating and cooling rates add a new dimension to the study of the
                 </div>
                 <div class="slide-txtbox">
                     <p>
-                        The Riber X-ray Photoelectron Spectroscopy instrument is a surface sensitive analysis tool
-                        which can measure the elemental and chemical composition of a sample. It measures the
-                        kinetic energy of photo-emitted core electrons from atoms ~5–10 nm deep which gives
-                        information about the bonding configuration of the near-surface atoms.
-                        <strong>Specifications</strong>
-                    </p>
+                        The Riber X-ray Photoelectron Spectroscopy (XPS) system is a surface-sensitive technique used to determine the elemental composition 
+                        and chemical states of materials. By measuring the kinetic energy of photoemitted electrons from the top 5–10 nm of a sample, 
+                        it provides insight into near-surface bonding configurations and chemistry.
+                        <strong> Specifications</strong>
+                   </p>
+
 
                     <ul>
                         <li>Spot size: 2–3 mm diameter
@@ -321,45 +405,8 @@ The ultra-high heating and cooling rates add a new dimension to the study of the
                     </ul>
                 </div>
             </div>
-
-
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/facilities/Janis-2000.jpg" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a">Janis Probe Station for Charge Transport Measurements</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>A commercial probe station (<a href="http://www.janis.com/ProbeStations_Home_KeySupplier.aspx">Janis</a>) with 4 independent micrometers for positioning needle probes inside a turbo-pumped high vacuum chamber is employed to characterize charge transport in organic films. The electrical probes are coupled to triaxial feedthroughs on an electrically isolatable cold stage. Cooling is provided by a cryogen-free Gifford-McMahon refrigerator and allows access to temperatures as low as 5K using only gaseous He.</p>
-                </div>
-            </div>
-
-
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/facilities/AFM.jpg" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a">Atomic Force Microscopy</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>Atomic Force Microscopy (AFM) data is acquired using the MFP-3D-BIO commercial instrument by <a href="http://www.asylumresearch.com/Products/MFP-3D-BIO/MFP-3D-BIO.shtml">Asylum  Research</a>. This instrument features a variety of scan modes, scan sizes of ~1 um up to 90 um, and can obtain sub-nanometer resolution both laterally and vertically. Scan modes</p>
-                    <ul>
-                        <li>Contact Mode Topography</li>
-                        <li>AC Air Topography (High-quality topography with minimum damage to “soft” materials)</li>
-                        <li>Conducting AFM (in-situ sample illumination coming soon)</li>
-                        <li>Electric Field Microscopy</li>
-                        <li>Magnetic Field Microscopy</li>
-                        <li>Scanning Kelvin Probe Microscopy (measures electrostatic potential on the surface)</li>
-                    </ul>
-                </div>
-            </div>
-            
-
-            <div class="facpack">
+            -->
+        <!-- <div class="facpack">
                 <div class="imgtab">
                     <img src="../images/facilities/Transient-Pump-Probe-Spectroscopy.jpg" alt="">
                     <div class="txtbox">
@@ -368,94 +415,32 @@ The ultra-high heating and cooling rates add a new dimension to the study of the
                     </div>
                 </div>
                 <div class="slide-txtbox">
-                    <p>The pump beam at 1 KHz repetition rate (any wavelength from 270 nm to 3200 nm) is generated by a commercially available optical parametric amplifier pumped by a Ti:sapphire regenerative amplifier. Pulse laser excitation is then followed by a second broad band (350-1600 nm) generated in a CaF2 or sapphire or flint glass. A HELIOS transient absorption spectrometer is used for recording the dynamics of transient absorption spectra up to 6.8 ns with about 200 fs instrument response.</p>
+                    <p>This ultrafast pump–probe spectroscopy system uses tunable laser excitation from 270–3200 nm and broadband probing from 350–1600 nm to study excited-state dynamics in materials. A HELIOS transient absorption spectrometer records transient absorption spectra up to 6.8 ns with an instrument response of approximately 200 fs.</p>
                 </div>
-            </div>
-
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/facilities/TR-SHG.jpg" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a">Ultrafast Spectroscopy : Time Resolved Second Harmonic Generation (TR-SHG) and Transient Pump probe Microscopy</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>TR-SHG experiments are performed using a Ti- Sapphire laser (250 KHz, 800 nm) to study interface properties. The output of regenerative amplifier is split into two beams: one as probe (800 nm) and the other to generate a tunable pump beam (500–750 nm) via optical parametric amplification. In addition this setup is used to perform pump probe in transmission and reflection (especially for devices) geometry as well as transient absorption microscopy.</p>
-                </div>
-            </div>
-            
-
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/ImgUnavailable.png" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a">3D Vector Superconducting Magnet and Optical System</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>This equipment system has the unique capability to control the temperature of a removable sample probe over a temperature range of T 1.8 K to T = 300 K with simultaneous control of a magnetic field. The variable field is controllable up to ±6.0 Tesla in the z-axis with a 1 Tesla spherical rotatable vector (at any degree). This equipment provides a unique platform for <strong>spin transport, spin Seebeck, spin transfer torque, photoluminescence, electroluminescence, and magneto-thermoelectrics in various magnetic materials and organic-based spintronic devices that we will be studying</strong>. The optical access in the magnet system enables us to perform the magneto-optical measurement as a function of magnetic field and temperature, providing a non-contact but sensitive approach for the magnetic characterization of the studied magnetic materials and organic spintronic devices that we will be studying.
-The 2D FTS is performed using 1 KHz laser system unravel the electronic coupling between different resonances in the material. Dazzler pulse shaper is used in this experiment which can delay, filter, compress, split femtosecond pulses without losing coherence.</p>
-                </div>
-            </div>
-            
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/facilities/Sagnac-Interferometer.jpg" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a-a">Home-built Sagnac Interferometer</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>The Sagnac Interferometer is a high-resolution optical instrument consisting of a high-field sweepable superconducting magnet, cryogenic system to cool the sample, and assorted optical components. In contrast to the conventional magneto-optical set up of which sensitivity is limited around µradians, it is used to measure the ultra-small angular rotation (with resolution as fine as <strong>10 nano-radians</strong>) of linearly polarized light generated in various physical situations. Please see the figure 1 for the Sagnac Interferometer set up. <strong>Recently Sagnac Interferometer has been successfully applied to measure spin Seebeck effect in the ferromagnetic metal film</strong> (McLaughlin and Sun et al, <i>Phys. Rev. B: Rapid Communications</i> 95, 180401(R) (2017). ‘Editor’s suggestion’).</p>
-                </div>
-            </div>
-
-            <div class="facpack">
-                <div class="imgtab">
-                    <img src="../images/facilities/Dali_Cryogenic-Ferromagnetic-resonance.png" alt="">
-                    <div class="txtbox">
-                        <h2 class="learnMore-btn-a-a">Cryogenic Ferromagnetic Resonance and Spin Transfer Torque FMR Measurement</h2>
-                         
-                    </div>
-                </div>
-                <div class="slide-txtbox">
-                    <p>Ferromagnetic resonance is a spectroscopic technique that takes advantage of the coupling between an RF signal traveling in the coplanar waveguide, and the magnetization of a sample sitting on top of the waveguide (see Figure 4). This is a set of accessory inserts for the Physical Property Measurement System (PPMS) facility that is located in the Department of Materials Science and Engineering. The equipment consists of two main instruments, namely the PPMS ferromagnetic resonance (FMR) Stand-alone CryoFMR probe, PhaseFMR spectrometer (PFMR) as well as PPMS Permute Box that allows electrical detection from the FMR probe. Both, the use of the PFMR and the CryoFMR technique require the presence of strong, fast sweepable magnetic fields, highly sophisticated Keysight microwave sources with tunable frequency in the centimeter wavelength range (9kHz to 20 GHz) as well a complex electronics for the control and data collection.</p>
-                </div>
-            </div>
-
-        </div>
+            </div> -->
     </div>
-
-    
     <footer>
-        <div class="orangeline"></div>
-        <h1><strong>NC STATE</strong> ORaCEL</h1>
+        <div class="footer-brand"><strong>NC STATE</strong> ORaCEL</div>
         <div class="ftr1">
             <div class="ftrAddr">
-                  <p>840 Main Campus Dr <br>Raleigh, NC 27606</p>
+                  <p><strong>ORaCEL offices</strong><br><a href="https://www.google.com/maps/search/?api=1&amp;query=840%20Main%20Campus%20Drive%2C%20Raleigh%2C%20NC%2027606">840 Main Campus Drive</a><br>Raleigh, NC 27606</p>
+                  <p><strong>ORaCEL shared facilities</strong><br><a href="https://www.google.com/maps/search/?api=1&amp;query=851%20Main%20Campus%20Drive%2C%20Raleigh%2C%20NC%2027606">851 Main Campus Drive</a><br>Raleigh, NC 27606</p>
                   <p>Email:oracelgroup@ncsu.edu</p> 
                   <p>1-919-515-2011</p>
             </div>
             <div class="ftrDev">
-                <h2>Website Development and Maintenance Contact</h2>
-                <p><a href="https://chemistry.sciences.ncsu.edu/people/amiya-paul/">Amiya Paul</a> (Developer)</p>
-                <p><a href="https://chemistry.sciences.ncsu.edu/people/raja-ghosh/">Raja Ghosh</a></p>
+                <h2>Website Development and Maintenance</h2>
+                <p><strong>Developers</strong><br><a href="https://chemistry.sciences.ncsu.edu/people/amiya-paul/">Amiya Paul</a><br>Anushka Singh<br>Subhrangsu Mukherjee</p>
+                <p><strong>Maintenance contacts</strong><br><a href="https://chemistry.sciences.ncsu.edu/people/raja-ghosh/">Raja Ghosh</a><br><a href="mailto:smukher6@ncsu.edu">Subhrangsu Mukherjee</a></p>
             </div>
             <div class="ftrConnect">
-                <h2>Office Location</h2>
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6474.113850289834!2d-78.6757374!3d35.773978!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89acf59eee123a45%3A0xa78fe2e350e5ac48!2sPartners%20III%2C%20851%20Main%20Campus%20Dr%2C%20Raleigh%2C%20NC%2027606!5e0!3m2!1sen!2sus!4v1756444590183!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                <a href="https://www.twitter.com/NcsuOracel"><h2>Connect On X</h2></a>
+                <h2>Facilities Location</h2>
+                <iframe title="Map of ORaCEL shared facilities at 851 Main Campus Drive" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6474.113850289834!2d-78.6757374!3d35.773978!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89acf59eee123a45%3A0xa78fe2e350e5ac48!2sPartners%20III%2C%20851%20Main%20Campus%20Dr%2C%20Raleigh%2C%20NC%2027606!5e0!3m2!1sen!2sus!4v1756444590183!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <a href="https://www.linkedin.com/company/ncstateoracel/"><h2>Connect on LinkedIn</h2></a>
             </div>
         </div>
         <p>© 2025 NC State University. All rights reserved.</p>
     </footer>
-
-    <script>
-        
-    </script>
     
     <script src="../scripts/allFile.js"></script>
 </body>

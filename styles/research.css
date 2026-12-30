@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 
 
@@ -15,17 +14,29 @@
     display: block;
     max-width: 1200px;
     margin: auto;
-    font-size: 65px;
+    font-size: clamp(2.25rem, 4.4vw, 3rem);
     margin-top: 50px;
-    color: red;
+    color: #212529;
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
 }
 
 
 .orangeLine{
     max-width: 1200px;
-    height: 2px;
-    background-color: orange;
+    height: 3px;
+    background-color: transparent;
     margin: auto;
+    width: min(1200px, 90vw);
+    background: linear-gradient(to right, #CC0000 0 64px, transparent 64px);
+}
+
+.researchIntro{
+    max-width: 1200px;
+    margin: 25px auto 0;
+    font-size: 18px;
+    line-height: 1.65;
 }
 
 
@@ -38,10 +49,12 @@
 }
 
 .cont1 h1{
-    color: rgb(221, 0, 0);
+    color: #212529;
     max-width: 1200px;
     margin: auto;
     margin-bottom: 40px;
+    font-size: 32px;
+    font-weight: 600;
 }
 
 
@@ -84,10 +97,59 @@
 
 .cont1 .tabs h2{
     max-width: 450px;
-    font-size: 50px;
+    font-size: clamp(1.65rem, 3.2vw, 2rem);
     margin: 20px;
-    margin-bottom: 50px;
+    margin-bottom: 20px;
     color: white;
+    font-weight: 600;
+}
+
+.cont1 .tabs p{
+    max-width: 520px;
+    margin: 20px;
+    color: white;
+    font-size: 17px;
+    line-height: 1.65;
+}
+
+.researchDetail{
+    margin: 10px 20px 20px;
+    max-width: 620px;
+}
+
+.cont1 .tabs .researchDetail h3{
+    color: white;
+    font-size: 24px;
+    margin: 24px 0 8px;
+}
+
+.cont1 .tabs .researchDetail p{
+    margin: 0 0 14px;
+    max-width: 620px;
+    font-size: 17px;
+    line-height: 1.65;
+}
+
+.cont1 .tabs .researchDetail ul{
+    color: white;
+    margin: 0 0 18px 20px;
+    padding: 0;
+    font-size: 17px;
+    line-height: 1.65;
+}
+
+.cont1 .tabs .researchDetail a{
+    border: none;
+    padding: 0;
+    margin: 0;
+    font-size: inherit;
+    border-radius: 0;
+    text-decoration: underline;
+}
+
+.cont1 .tabs .researchDetail a:hover{
+    color: white;
+    background-color: transparent;
 }
 
 .cont1 .tabs a{
@@ -96,8 +158,9 @@
     margin: 20px;
     border: 2px solid white;
     padding: 10px;
-    font-size: 20px;
+    font-size: 16px;
     border-radius: 10px;
+    font-weight: 600;
 }
 
 .cont1 .tabs a:hover{
@@ -122,17 +185,18 @@
 }
 
 .cont2 h2{
-    font-size: 30px;
+    font-size: 26px;
     margin-bottom: 10px;
+    font-weight: 600;
 }
 
 .cont2 a{
     text-decoration: none;
-    color: red;
+    color: #CC0000;
 }
 
 .cont2 a:hover{
-    border-bottom: 2px solid red;
+    border-bottom: 2px solid #CC0000;
 }
 
 
@@ -154,13 +218,27 @@
     
     .topText{
         max-width: 90vw;
-        font-size: 55px;
-    }
+        font-size: clamp(2.25rem, 4.4vw, 3rem);
+    font-weight: 700;
+    color: #212529;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+}
 
 
     .orangeLine{
         max-width: 90vw;
-    }
+    width: min(1200px, 90vw);
+    background: linear-gradient(to right, #CC0000 0 64px, transparent 64px);
+    background-color: transparent;
+    height: 3px;
+}
+
+    .researchIntro{
+        max-width: 90vw;
+        font-size: 18px;
+    line-height: 1.65;
+}
 
     .cont1{
         margin: 30px 0;
@@ -168,7 +246,10 @@
 
     .cont1 h1{
         max-width: 90vw;
-    }
+    color: #212529;
+    font-size: 32px;
+    font-weight: 600;
+}
        
 
 
@@ -179,13 +260,27 @@
 
     .topText{
         max-width: 90vw;
-        font-size: 55px;
-    }
+        font-size: clamp(2.25rem, 4.4vw, 3rem);
+    font-weight: 700;
+    color: #212529;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+}
 
 
     .orangeLine{
         max-width: 90vw;
-    }
+    width: min(1200px, 90vw);
+    background: linear-gradient(to right, #CC0000 0 64px, transparent 64px);
+    background-color: transparent;
+    height: 3px;
+}
+
+    .researchIntro{
+        max-width: 90vw;
+        font-size: 18px;
+    line-height: 1.65;
+}
 
 
 
@@ -199,7 +294,10 @@
     .cont1 h1{
         max-width: 90vw;
         margin-bottom: 20px;
-    }
+    color: #212529;
+    font-size: 32px;
+    font-weight: 600;
+}
 
 
     .cont1 .tabs{
@@ -222,10 +320,17 @@
 
     .cont1 .tabs h2{
         max-width: 40vw;
-        font-size: 30px;
+        font-size: clamp(1.65rem, 3.2vw, 2rem);
         margin: 20px;
         margin-bottom: 20px;
-    }
+    font-weight: 600;
+}
+
+    .cont1 .tabs p{
+        max-width: 80vw;
+        font-size: 17px;
+    line-height: 1.65;
+}
     
 
 }
@@ -234,13 +339,27 @@
 @media (max-width: 399px) {
     .topText{
         max-width: 90vw;
-        font-size: 55px;
-    }
+        font-size: clamp(2.25rem, 4.4vw, 3rem);
+    font-weight: 700;
+    color: #212529;
+    line-height: 1.12;
+    letter-spacing: -0.025em;
+}
 
 
     .orangeLine{
         max-width: 90vw;
-    }
+    width: min(1200px, 90vw);
+    background: linear-gradient(to right, #CC0000 0 64px, transparent 64px);
+    background-color: transparent;
+    height: 3px;
+}
+
+    .researchIntro{
+        max-width: 90vw;
+        font-size: 18px;
+    line-height: 1.65;
+}
 
 
 
@@ -254,7 +373,10 @@
     .cont1 h1{
         max-width: 90vw;
         margin-bottom: 20px;
-    }
+    color: #212529;
+    font-size: 32px;
+    font-weight: 600;
+}
 
 
     .cont1 .tabs{
@@ -277,18 +399,26 @@
 
     .cont1 .tabs h2{
         max-width: 80vw;
-        font-size: 30px;
+        font-size: clamp(1.65rem, 3.2vw, 2rem);
         margin: 20px;
         margin-bottom: 20px;
-    }
+    font-weight: 600;
+}
+
+    .cont1 .tabs p{
+        max-width: 80vw;
+        font-size: 17px;
+    line-height: 1.65;
+}
 
     .cont1 .tabs a{
         margin: 20px;
         border: 2px solid white;
         padding: 5px 10px;
-        font-size: 20px;
+        font-size: 16px;
         border-radius: 10px;
-    }
+    font-weight: 600;
+}
 
 
 }

@@ -1,221 +1,53 @@
-
-
-
-
-// slider
-
-const slides = document.querySelectorAll('.slides');
-const imgSlider = document.querySelector('.imgSlider');
-const lenSlide = slides.length;
-const buttonSlide = document.querySelector('.buttonSlide');
-const myFrame = document.querySelector('.frame');
-
-let activeIndex = 0;
-
-for(let i=0; i<lenSlide; i++){
-    const div = document.createElement('div');
-    div.className = 'btnSlide';
-    buttonSlide.appendChild(div);
-};
-
-const buttons = document.querySelectorAll('.btnSlide');
-
-const changeBG = ()=>{
-    buttons.forEach((button) =>{
-        button.style.backgroundColor = 'transparent';
+(() => {
+    const frame = document.querySelector('.frame');
+    if (!frame) return;
+    const slides = [...frame.querySelectorAll('.slides')];
+    const dots = frame.querySelector('.buttonSlide');
+    const toggle = frame.querySelector('.slide-toggle');
+    const prev = frame.querySelector('.slide-prev');
+    const next = frame.querySelector('.slide-next');
+    if (!slides.length || !dots || !toggle || !prev || !next) return;
+    const imageArea = frame.querySelector('.imgSlider');
+    let index = 0, playing = true, pausedByHover = false, timer = null;
+    const buttons = slides.map((slide,i) => {
+        slide.setAttribute('aria-label', (i+1) + ' of ' + slides.length);
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'btnSlide';
+        button.setAttribute('aria-label','Show slide ' + (i+1));
+        button.addEventListener('click', () => { stop(); show(i); });
+        dots.appendChild(button);
+        return button;
     });
-    buttons[activeIndex].style.backgroundColor = 'white';
-};
-
-buttons[0].style.backgroundColor = 'white';
-
-buttons.forEach((btn,i) =>{
-    btn.addEventListener('click', ()=>{
-        activeIndex = i;
-        imgSlider.style.transform = `translateX(-${i*myFrame.offsetWidth}px)`;
-        // FADE EFFECT (instead of translateX)
-        slides.forEach(s => s.style.opacity = 0);
-        slides[activeIndex].style.opacity = 1;
-        changeBG();
+    function show(i) {
+        index = (i + slides.length) % slides.length;
+        slides.forEach((slide,j) => {
+            const active = j === index;
+            slide.classList.toggle('is-active',active);
+            slide.inert = !active;
+            if (active) slide.removeAttribute('aria-hidden');
+            else slide.setAttribute('aria-hidden','true');
+            slide.querySelectorAll('a').forEach(link => { if(active) link.removeAttribute('tabindex'); else link.tabIndex=-1; });
+            buttons[j].setAttribute('aria-current',active?'true':'false');
+        });
+    }
+    function sync() {
+        clearInterval(timer);
+        timer = null;
+        toggle.textContent = playing ? 'Pause' : 'Play';
+        toggle.setAttribute('aria-label', playing ? 'Pause slideshow' : 'Play slideshow');
+        if (playing && !pausedByHover && !document.hidden) timer = setInterval(() => show(index+1),6500);
+    }
+    function stop() { playing=false; sync(); }
+    prev.addEventListener('click', () => { stop(); show(index-1); });
+    next.addEventListener('click', () => { stop(); show(index+1); });
+    toggle.addEventListener('click', () => { playing=!playing; sync(); });
+    imageArea?.addEventListener('pointerenter', e => { if(e.pointerType === 'mouse') { pausedByHover=true; sync(); } });
+    imageArea?.addEventListener('pointerleave', e => { if(e.pointerType === 'mouse') { pausedByHover=false; sync(); } });
+    frame.addEventListener('focusin', e => { if (e.target !== toggle) stop(); });
+    frame.addEventListener('keydown', e => {
+        if (e.key==='ArrowLeft' || e.key==='ArrowRight') { e.preventDefault(); stop(); show(index+(e.key==='ArrowRight'?1:-1)); }
     });
-});
-
-
-// start slideshow
-
-let slideInterval;
-
-const playSlide = () =>{
-    activeIndex += 1;
-    if(activeIndex>lenSlide-1){
-        activeIndex = 0;
-    };
-    imgSlider.style.transform = `translateX(-${activeIndex*myFrame.offsetWidth}px)`;
-    //  FADE EFFECT
-    slides.forEach(s => s.style.opacity = 0);
-    slides[activeIndex].style.opacity = 1;
-    changeBG();
-};
-
-const startSlideShow = () => {
-    slideInterval = setInterval(() =>{
-        playSlide();
-    }, 5000);
-};
-
-startSlideShow();
-
-
-const stopSlideShow = ()=>{
-    clearInterval(slideInterval);
-};
-
-imgSlider.addEventListener('mouseover', stopSlideShow);
-imgSlider.addEventListener('mouseout', startSlideShow);
-buttonSlide.addEventListener('mouseover', stopSlideShow);
-buttonSlide.addEventListener('mouseout', startSlideShow);
-
-
-// const tourBtn = document.querySelector('takeTour');
-
-// tourBtn.addEventListener('mouseover', ()=>{
-//     document.getElementById("tourBTN").innerText = "Partners 3, Room 170     &#8594;";
-// });
-
-const tourBtn = document.querySelector('.takeTour'); // select the div with class "takeTour"
-
-tourBtn.addEventListener('mouseover', () => {
-    document.getElementById("tourBTN").innerHTML = "Partners 3, Room 170 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &#8594;";
-});
-
-tourBtn.addEventListener('mouseout', () => {
-    document.getElementById("tourBTN").innerHTML = "Partners 3, Room 170 &nbsp;&nbsp; &#8594;"; // reset without arrow
-});
-
-tourBtn.addEventListener('click', () => {
-    window.location.href = "https://my.matterport.com/show/?m=J7WeZYuups1";
-});
-
-
-
-
-
-
-// image collage slider 1
-
-const imgSlide1 = document.querySelectorAll('.imgslide1');
-const imageSlider1 = document.querySelector('.imageSlider1');
-const lengthSlide1 = imgSlide1.length;
-const btnPages1 = document.querySelector('.btnPages1');
-const collage1 = document.querySelector('.collage1');
-
-let actInd1 = 0;
-
-for(let i=0; i<lengthSlide1; i++){
-    const newDiv1 = document.createElement('div');
-    newDiv1.className = 'btnPage1';
-    btnPages1.appendChild(newDiv1);
-};
-
-const collageBTN1 = document.querySelectorAll('.btnPage1');
-
-const chBG1 = ()=>{
-    collageBTN1.forEach((button1) =>{
-        button1.style.backgroundColor = 'transparent';
-    });
-    collageBTN1[actInd1].style.backgroundColor = 'white';
-};
-
-collageBTN1[0].style.backgroundColor = 'white';
-
-collageBTN1.forEach((btn,i) =>{
-    btn.addEventListener('click', ()=>{
-        actInd1 = i;
-        imageSlider1.style.transform = `translateX(-${i*collage1.offsetWidth}px)`;
-        chBG1();
-    });
-});
-
-
-// start slideshow
-
-let slideIntval1;
-
-const playCollage1 = () =>{
-    actInd1 += 1;
-    if(actInd1>lengthSlide1-1){
-        actInd1 = 0;
-    };
-    imageSlider1.style.transform = `translateX(-${actInd1*collage1.offsetWidth}px)`;
-    chBG1();
-};
-
-const stSlideShow1 = () => {
-    slideIntval1 = setInterval(() =>{
-        playCollage1();
-    }, 2000);
-};
-
-stSlideShow1();
-
-
- 
-
-
-// image collage slider 2
-
-const imgSlide2 = document.querySelectorAll('.imgslide2');
-const imageSlider2 = document.querySelector('.imageSlider2');
-const lengthSlide2 = imgSlide2.length;
-const btnPages2 = document.querySelector('.btnPages2');
-const collage2 = document.querySelector('.collage2');
-
-let actInd2 = 0;
-
-for(let i=0; i<lengthSlide2; i++){
-    const newDiv2 = document.createElement('div');
-    newDiv2.className = 'btnPage2';
-    btnPages2.appendChild(newDiv2);
-};
-
-const collageBTN2 = document.querySelectorAll('.btnPage2');
-
-const chBG2 = ()=>{
-    collageBTN2.forEach((button) =>{
-        button.style.backgroundColor = 'transparent';
-    });
-    collageBTN2[actInd2].style.backgroundColor = 'white';
-};
-
-collageBTN2[0].style.backgroundColor = 'white';
-
-collageBTN2.forEach((btn,i) =>{
-    btn.addEventListener('click', ()=>{
-        actInd2 = i;
-        imageSlider2.style.transform = `translateX(-${i*collage2.offsetWidth}px)`;
-        chBG2();
-    });
-});
-
-
-// start slideshow
-
-let slideIntval2;
-
-const playCollage2 = () =>{
-    actInd2 += 1;
-    if(actInd2>lengthSlide2-1){
-        actInd2 = 0;
-    };
-    imageSlider2.style.transform = `translateX(-${actInd2*collage2.offsetWidth}px)`;
-    chBG2();
-};
-
-const stSlideShow2 = () => {
-    slideIntval2 = setInterval(() =>{
-        playCollage2();
-    }, 2000);
-};
-
-stSlideShow2();
-
+    document.addEventListener('visibilitychange',sync);
+    show(0); sync();
+})();

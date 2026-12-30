@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 
 
@@ -16,7 +15,7 @@
 *{
     margin: 0;
     padding: 0;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Roboto', Arial, sans-serif;
 }
 
 
@@ -64,7 +63,7 @@
     z-index: 0;
 }
 
-
+/* this part casts a semi-transparent overlay on the images from the top */
 .slides::after {
     content: "";
     position: absolute;
@@ -72,7 +71,7 @@
     left: 0;
     width: 100%;
     height: 100%;
-    background: rgba(0,0,0,0.2);
+    background: rgba(0,0,0,0.0);
     z-index: 1;
 }
 
@@ -88,7 +87,7 @@
 }
 
 
-.imgInfo h1 {
+.imgInfo h2 {
     position: absolute;
     bottom: 140px;
     left: 50%;
@@ -157,9 +156,10 @@
 .cont3 h2{
     width: 400px;
     padding: 25px;
-    font: 15px;
-    font-weight: 200;
+    font-weight: 400;
     color: black;
+    font-size: 18px;
+    line-height: 1.65;
 }
 
 .takeTour{
@@ -195,21 +195,22 @@
 
 .cont2 {
   max-width: 100%;
-  background-color: rgb(36, 36, 36);
+  background-color: #212529;
 }
 
 .cont2 h2 {
   color: white;
-  font-size: 2.2rem;
+  font-size: clamp(1.7rem, 3.5vw, 2rem);
   padding-top: 50px;
   padding-left: 20px;
   max-width: 1200px;
   margin: auto;
+    font-weight: 600;
 }
 
 .hedUL{
     text-decoration: underline;
-    text-decoration-color: red;
+    text-decoration-color: #CC0000;
     text-underline-offset: 10px;
 }
 
@@ -257,6 +258,7 @@
     text-align: center;
     width: 100%;
     padding: 0;
+    font-weight: 600;
 }
 
 .cont2_tabs .txtbox a{
@@ -268,8 +270,8 @@
     border: 1px solid white;
     padding: 5px 8px;
     transition: all 0.5s;
-    font-size: 10px;
-    font-weight: 800;
+    font-size: 14px;
+    font-weight: 600;
 }
 
 .cont2_tabs .txtbox a:hover{
@@ -283,9 +285,10 @@
     max-width: 800px;
     margin: auto;
     padding: 30px 20px 80px 20px;
-    font-size: 18px;
+    font-size: 17px;
     color: white;
-    font-weight: 200;
+    font-style: normal;
+    line-height: 1.65;
 }
 
 
@@ -293,16 +296,17 @@
 /* Cont4 */
 
 .cont4{
-    background-color: rgb(36, 36, 36);
+    background-color: #212529;
     color: white;
 }
 
-.cont4 h1{
+.cont4 > .home-section-title{
   color: white;
-  font-size: 2.2rem;
+  font-size: clamp(1.7rem, 3.5vw, 2rem);
   padding: 50px 0 50px 20px;
   max-width: 1200px;
   margin: auto;
+    font-weight: 600;
 }
 
 .cont4All{
@@ -355,8 +359,8 @@
     border: 1px solid white;
     padding: 5px 8px;
     transition: all 0.5s;
-    font-size: 10px;
-    font-weight: 800;
+    font-size: 14px;
+    font-weight: 600;
 }
 
 .cont4 .img1 .txtbox a:hover{
@@ -367,14 +371,16 @@
 
 .cont4 h2{
     font-size: 20px;
+    font-weight: 600;
 }
 
 .cont4 p{
     max-width: 800px;
     margin: auto;
     padding: 30px 20px 80px 20px;
-    font-size: 18px;
-    font-weight: 200;
+    font-size: 17px;
+    font-style: normal;
+    line-height: 1.65;
 }
 
 
@@ -382,12 +388,13 @@
 /* Cont5 */
 
 
-.cont5 h1{
-    font-size: 2.2rem;
+.cont5 > .home-section-title{
+    font-size: clamp(1.7rem, 3.5vw, 2rem);
     padding: 50px 0 50px 20px;
     max-width: 600px;
     max-width: 1200px;
     margin: auto;
+    font-weight: 600;
 }
 
 .cont5All{
@@ -439,8 +446,8 @@
     border: 1px solid white;
     padding: 5px 8px;
     transition: all 0.5s;
-    font-size: 10px;
-    font-weight: 800;
+    font-size: 14px;
+    font-weight: 600;
 }
 
 .cont5 .img1 .txtbox a:hover{
@@ -453,8 +460,9 @@
     max-width: 800px;
     margin: auto;
     padding: 30px 20px 80px 20px;
-    font-size: 18px;
-    font-weight: 200;
+    font-size: 17px;
+    font-style: normal;
+    line-height: 1.65;
 }
 
 
@@ -483,7 +491,7 @@
         height: 75vw;
     }
 
-    /* .imgInfo h1{
+    /* .imgInfo h2{
         font-size: 50px;
         margin: 30px;
     }
@@ -498,7 +506,7 @@
 @media (min-width: 400px) and (max-width: 829px) {
 
 
-    .imgInfo h1{
+    .imgInfo h2{
         display: none;
     }
 
@@ -520,9 +528,10 @@
     
 
     .cont2 h2 {
-    font-size: 2.4rem;
+    font-size: clamp(1.7rem, 3.5vw, 2rem);
     padding-top: 20px;
-    }
+    font-weight: 600;
+}
 
 
     .cont2_set {
@@ -540,7 +549,10 @@
     .cont3 h2{
         width: 94vw;
         padding: 21px;
-    }
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.65;
+}
 
     .takeTour{
         width: 94vw;
@@ -573,10 +585,11 @@
         margin-left: 3vw;
     }
 
-    .cont4 h1{
-        font-size: 2.5rem;
+    .cont4 > .home-section-title{
+        font-size: clamp(1.7rem, 3.5vw, 2rem);
         padding: 20px;
-    }
+    font-weight: 600;
+}
 
     .cont4 .text_box{
         width: 94vw;
@@ -603,10 +616,11 @@
         margin-left: 3vw;
     }
 
-    .cont5 h1{
-        font-size: 2.5rem;
+    .cont5 > .home-section-title{
+        font-size: clamp(1.7rem, 3.5vw, 2rem);
         padding: 20px;
-    }
+    font-weight: 600;
+}
 
 
     .cont5 .text_box{
@@ -634,7 +648,7 @@
    
 
 
-    .imgInfo h1{
+    .imgInfo h2{
         display: none;
     }
 
@@ -656,9 +670,10 @@
     
 
     .cont2 h2 {
-    font-size: 2.4rem;
+    font-size: clamp(1.7rem, 3.5vw, 2rem);
     padding-top: 20px;
-    }
+    font-weight: 600;
+}
 
 
     .cont2_set {
@@ -677,7 +692,10 @@
         width: 94vw;
         padding: 21px;
         margin-left: 3vw;
-    }
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.65;
+}
 
     .takeTour{
         width: 94vw;
@@ -710,10 +728,11 @@
         margin-left: 3vw;
     }
 
-    .cont4 h1{
-        font-size: 2.5rem;
+    .cont4 > .home-section-title{
+        font-size: clamp(1.7rem, 3.5vw, 2rem);
         padding: 20px;
-    }
+    font-weight: 600;
+}
 
     .cont4 .text_box{
         width: 94vw;
@@ -744,10 +763,11 @@
         margin-left: 3vw;
     }
 
-    .cont5 h1{
-        font-size: 2.5rem;
+    .cont5 > .home-section-title{
+        font-size: clamp(1.7rem, 3.5vw, 2rem);
         padding: 20px;
-    }
+    font-weight: 600;
+}
 
 
     .cont5 .text_box{
@@ -780,3 +800,57 @@
 
 
 
+
+/* Preserve the slideshow; improve headline readability on every viewport. */
+.imgInfo h2 { display: block; width: min(90%, 960px); text-align: center; white-space: normal; overflow: visible; font-size: clamp(1.35rem, 3vw, 2.5rem); font-weight: 700; line-height: 1.16; text-shadow: 0 2px 12px rgba(0,0,0,.65); }
+.imgInfo a { font-weight: 600; font-size: 16px; }
+.imgInfo { background-image: linear-gradient(to top, rgba(0,0,0,.88), rgba(0,0,0,.3) 38%, transparent 72%); }
+.frame { box-shadow: 0 8px 24px rgba(0,0,0,.18); }
+.btnSlide { margin: 12px; }
+.cont5 .img1 .txtbox h2 { font-size: 20px; font-weight: 600; }
+@media (max-width: 829px) { .frame { min-height: 300px; } .imgInfo h2 { bottom: 100px; font-size: clamp(1.15rem, 3.1vw, 1.65rem); } .imgInfo a { bottom: 54px; font-size: 14px; } .btnSlide { margin: 9px; } }
+
+/* Responsive homepage carousel and research highlights */
+.frame { box-sizing: border-box; width: min(1200px, 92%); height: auto; aspect-ratio: 16 / 9; min-height: 420px; max-height: 720px; border-radius: 8px; overflow: hidden; margin: 36px auto 44px; background: #171A1D; box-shadow: 0 6px 20px rgba(33,37,41,.14); }
+.imgSlider { display: block; position: absolute; inset: 0; width: auto; height: auto; }
+.slides { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity .65s ease, visibility .65s; }
+.slides.is-active { opacity: 1; visibility: visible; z-index: 1; }
+.slides::after { pointer-events: none; }
+.imgInfo { background: linear-gradient(to top, rgba(0,0,0,.93), rgba(0,0,0,.73) 25%, rgba(0,0,0,.20) 58%, transparent 85%); box-sizing: border-box; position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 15px; padding: 24px 5% 86px; text-align: center; }
+.imgInfo h2 { position: static; transform: none; width: min(100%, 920px); display: block; white-space: normal; overflow: visible; font-size: clamp(1.5rem, 3.4vw, 2.85rem); font-weight: 700; line-height: 1.16; }
+.imgInfo a { position: static; transform: none; display: inline-flex; color: white; border: 1px solid white; padding: 8px 14px; font-size: 16px; background: rgba(0,0,0,.35); border-radius: 4px; }
+.slide-controls { position: absolute; bottom: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 12px 8px; background: rgba(0,0,0,.55); z-index: 4; }
+.slide-controls button { cursor: pointer; color: white; border: 1px solid rgba(255,255,255,.85); border-radius: 5px; background: transparent; min-height: 36px; min-width: 36px; font-weight: 600; line-height: 1; }
+.slide-controls .slide-toggle { padding: 0 10px; font-size: 14px; }
+.slide-prev, .slide-next { font-size: 26px; }
+.buttonSlide { position: static; width: auto; display: flex; align-items: center; gap: 7px; }
+.buttonSlide .btnSlide { margin: 0; min-height: 15px; min-width: 15px; width: 15px; height: 15px; border-radius: 50%; display: block; }
+.buttonSlide .btnSlide[aria-current="true"] { background: #fff; }
+.slide-controls button:hover { background: rgba(255,255,255,.2); }
+.cont2 h2, .home-section-title { box-sizing: border-box; width: min(1200px, 92%); padding: 40px 0 0; margin: 0 auto; font-size: clamp(1.65rem, 3.2vw, 2rem); font-weight: 600; }
+.cont2 > p, .cont4 > p, .cont5 > p { box-sizing: border-box; width: min(900px, 92%); padding: 20px 0 28px; font-size: 18px; }
+.cont2 .txtbox h2 { padding: 0 10px; font-size: 21px; }
+.cont2_set, .cont4All, .cont5All { width: min(1200px, 92%); display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; box-sizing: border-box; padding: 0 0 44px; }
+.cont2_tabs, .cont4 .img1, .cont5 .img1 { width: 100%; margin: 0; min-width: 0; border-radius: 7px; overflow: hidden; height: auto; aspect-ratio: 3/2; }
+.cont4All .img1 img, .cont5All .img1 img { width: 100%; height: 100%; margin: 0; object-fit: cover; display: block; }
+.cont4 .img1 .txtbox h2, .cont5 .img1 .txtbox h2 { box-sizing: border-box; padding: 0 15px; line-height: 1.3; }
+.cont3 { box-sizing: border-box; width: min(1200px, 92%); margin: auto; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 30px; padding: 44px 0; }
+.cont3 > p { font-size: 18px; color: #343A40; }
+.takeTour { display: flex; flex-direction: column; justify-content: center; height: auto; min-height: 150px; width: auto; box-sizing: border-box; text-align: left; padding: 24px; color: white; background: #CC0000; border-radius: 7px; text-decoration: none; }
+.takeTour:hover { color: white; background: #A00000; }
+.takeTour h2 { box-sizing: border-box; width: auto; padding: 0; color: white; font-size: clamp(1.35rem, 2.4vw, 1.8rem); font-weight: 600; }
+.takeTour p { padding: 0; margin-top: 10px; color: #fff; }
+@media (max-width: 740px) { .frame { width: 92%; aspect-ratio: 4/3; min-height: 350px; margin: 20px auto 30px; } .imgInfo { padding-bottom: 78px; } .imgInfo h2 { font-size: clamp(1.25rem, 5vw, 1.7rem); } .slide-controls { gap: 6px; } .buttonSlide { gap: 4px; } .buttonSlide .btnSlide { min-width: 12px; width: 12px; min-height: 12px; height: 12px; } .cont2_set, .cont4All, .cont5All, .cont3 { grid-template-columns: 1fr; gap: 16px; } .cont3 { padding: 30px 0; } .cont4 .img1 .txtbox h2, .cont5 .img1 .txtbox h2 { font-size: 18px; } }
+@media (prefers-reduced-motion: reduce) { .slides { transition: none; } }
+
+/* Fit the full slideshow and controls in a typical desktop viewport. */
+@media (min-width: 830px) { .frame { aspect-ratio: auto; height: clamp(420px, 61vh, 640px); max-height: none; margin-top: 30px; } }
+.buttonSlide .btnSlide { box-sizing: border-box; border: none; min-width: 24px; min-height: 28px; width: 24px; height: 28px; position: relative; }
+.buttonSlide .btnSlide::after { content: ''; position: absolute; inset: 7px 5px; border: 1px solid #fff; border-radius: 50%; }
+.buttonSlide .btnSlide[aria-current="true"] { background: transparent; }
+.buttonSlide .btnSlide[aria-current="true"]::after { background: #fff; }
+@media (max-width: 740px) { .buttonSlide { gap: 1px; } .buttonSlide .btnSlide { min-width: 20px; width: 20px; } .buttonSlide .btnSlide::after { inset: 8px 4px; } }
+@media (max-width: 350px) { .slide-controls { flex-wrap: wrap; } .buttonSlide { flex-basis: 100%; justify-content: center; order: 1; } .imgInfo { padding-bottom: 110px; } }
+
+/* Keep faces in view in the new laboratory slideshow photographs. */
+.slides img.slide-lab-photo { object-position: center 22%; }

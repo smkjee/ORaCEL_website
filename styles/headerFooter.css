@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Roboto+Condensed:wght@500;600;700&display=swap');
 
 
 
@@ -24,7 +24,7 @@
 *{
     margin: 0;
     padding: 0;
-    font-family: 'Inter', sans-serif;
+    font-family: 'Roboto', Arial, sans-serif;
 }
 
 
@@ -58,17 +58,21 @@ header{
     width: 100%;
 }
 
-.headerImage h1{
+.headerImage .site-brand{
     position: absolute;
     width: 100%;
     color: white;
-    font-size: 50px;
+    font-size: clamp(1.65rem, 3.4vw, 3rem);
     text-align: center;
     top: 50px;
+    font-weight: 700;
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    line-height: 1.14;
 }
 
-.headerImage h1 b{
-    color: red;
+.headerImage .site-brand b{
+    font-family: inherit;
+    color: #CC0000;
 }
 
 .headerImage img {
@@ -78,7 +82,7 @@ header{
     width: 100%;
     height: 200px;
     object-fit: cover;
-    opacity: 0.6;
+    opacity: 0.8;
 }
 
 
@@ -101,12 +105,13 @@ header{
     text-decoration: none;
     color: white;
     line-height: 55px;
-    font-size: 22px;
+    font-size: 16px;
     padding: 0 20px;
+    font-weight: 500;
 }
 
 .navbar .inactive:hover{
-    color: red;
+    color: #FF9090;
 }
 
 .scrolled{
@@ -133,37 +138,22 @@ header{
 
 
 .navbar .active{
-    color: orange;
-    font-weight: 800;
+    color: white;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: #FF7474;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 8px;
 }
 
 .hiddenMenu .active{
-    color: orange;
+    color: #FF9090;
 }
 
 
 
-.reDropDiv {
-  display: none;
-  width: 200px;    
-  background-color: black;
-  border: 1px solid #ccc;
-  padding: 10px;
-  z-index: 1000;
-}
 
-.reDropDiv a{
-    display: block;
-    text-decoration: none;
-    width: 120px;
-    color: white;
-    text-align: center;
-    margin: 10px 20px;
-}
 
-.reDropDiv a:hover{
-    color: red;
-}
 
 
 
@@ -193,7 +183,7 @@ header{
     top: 248px;
     width: 100%;
     height: 2px;
-    background-color: red;
+    background-color: #CC0000;
 }
 
 
@@ -204,21 +194,13 @@ footer{
     background-color: rgb(172, 0, 0);
 }
 
-.orangeline{
-    display: block;
-    width: 100%;
-    background-color: orange;
-    height: 2px;
-}
-
-footer h1{
+footer .footer-brand{
     display: block;
     max-width: 1000px;
     color: white;
     margin: auto;
     padding: 20px 20px 10px 20px;
     text-align: center;
-    font-size: 25px;
 }
 
 .ftr1{
@@ -239,6 +221,8 @@ footer h1{
 .ftrAddr p{
     text-align: left;
     font-size: 15px;
+    font-weight: 400;
+    line-height: 1.55;
 }
 
 
@@ -246,13 +230,15 @@ footer h1{
 .ftrDev{
     position: relative;
     width: 250px;
-    padding: 5px 10px;
+    padding: 10px 10px;
 }
 
 .ftrDev h2{
     color: white;
-    margin-bottom: 3px;
-    font-size: 15px;
+    margin-bottom: 20px;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.3;
 }
 
 
@@ -260,11 +246,14 @@ footer h1{
     text-align: left;
     margin: 0;
     padding: 5px;
+
     font-size: 15px;
+    font-weight: 400;
+    line-height: 1.55;
 }
 
 .ftrConnect iframe{
-    width: 100%;
+    width: 100px;
     height: 100px;
 }
 
@@ -281,21 +270,26 @@ footer h1{
 
 .ftrConnect h2{
     color: white;
-    margin-bottom: 5px;
-    font-size: 20px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.3;
 }
 
 .ftrConnect a h2:hover{
-    color: yellow;
+    color: white;
+    text-decoration: underline;
 }
 
 
 footer p{
     text-align: center;
-    padding: 2px 10px;
+    padding: 10px;
     font-size: 15px;
     color: white;
-    font-weight: 700;
+    font-weight: 400;
+    line-height: 1.55;
 }
 
 
@@ -305,23 +299,30 @@ footer p a{
 }
 
 footer p a:hover{
-    color: yellow;
+    color: white;
+    text-decoration: underline;
 }
 
 
 @media (min-width: 830px) and (max-width: 1249px) {
-    .headerImage h1{
-        font-size: 40px;
+    .headerImage .site-brand{
+        font-size: clamp(1.65rem, 3.4vw, 3rem);
         margin-top: 20px;
-    }
+    font-weight: 700;
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    line-height: 1.14;
+}
 }
 
 
 @media (min-width: 400px) and (max-width: 829px) {
 
-    .headerImage h1{
-        font-size: 30px;
-    }
+    .headerImage .site-brand{
+        font-size: clamp(1.65rem, 3.4vw, 3rem);
+    font-weight: 700;
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    line-height: 1.14;
+}
 
     .navbar{
         display: none;
@@ -372,8 +373,9 @@ footer p a:hover{
     .menus ul li a{
         text-decoration: none;
         color: white;
-        font-size: 40px;
-    }
+        font-size: 21px;
+    font-weight: 500;
+}
 
 
     .closeMenu{
@@ -391,9 +393,12 @@ footer p a:hover{
 
 @media (max-width: 399px) {
     
-    .headerImage h1{
-        font-size: 30px;
-    }
+    .headerImage .site-brand{
+        font-size: clamp(1.65rem, 3.4vw, 3rem);
+    font-weight: 700;
+    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    line-height: 1.14;
+}
 
     .navbar{
         display: none;
@@ -444,8 +449,9 @@ footer p a:hover{
     .menus ul li a{
         text-decoration: none;
         color: white;
-        font-size: 40px;
-    }
+        font-size: 21px;
+    font-weight: 500;
+}
 
 
     .closeMenu{
@@ -458,3 +464,50 @@ footer p a:hover{
         z-index: 6;
     }
 }
+/* Shared typography defaults */
+body { color: #212529; font-size: 17px; line-height: 1.65; }
+h1, h2, h3, h4 { line-height: 1.22; }
+p { line-height: 1.65; }
+button, input { font: inherit; }
+a:focus-visible, button:focus-visible { outline: 3px solid #2574A9; outline-offset: 4px; }
+
+/* Unified ORaCEL type, rhythm and shared responsive header */
+:root { --oracel-red: #CC0000; --ink: #212529; --muted: #525D67; }
+body { background: #fff; color: var(--ink); font-size: 17px; line-height: 1.65; }
+.topText { font-size: clamp(2.15rem, 4.4vw, 2.75rem); font-weight: 700; line-height: 1.15; letter-spacing: -.025em; }
+.orangeLine { height: 3px; background: linear-gradient(to right,#CC0000 0 64px,transparent 64px); }
+.headerImage .site-brand { font-size: clamp(1.6rem,3.4vw,3rem); font-weight: 700; line-height: 1.16; box-sizing: border-box; padding: 0 24px; }
+.navbar { background: rgba(0,0,0,.68); }
+.navbar.scrolled { background: #181A1C; }
+.navbar a { white-space: nowrap; }
+.navbar .active { text-decoration-thickness: 3px; text-underline-offset: 7px; }
+footer .footer-brand { font-size: 28px; font-weight: 700; line-height: 1.2; }
+footer .ftr1 { width: min(1000px,92%); gap: 24px; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
+footer .ftrAddr, footer .ftrDev, footer .ftrConnect { width: auto; min-width: 0; padding: 8px 0; }
+footer .ftrConnect iframe { width: 100%; max-width: 250px; height: 145px; border-radius: 4px; }
+footer .ftrDev h2 { margin-bottom: 10px; }
+footer p { overflow-wrap: anywhere; }
+@media (min-width:830px) and (max-width:1050px) { .navbar li a { padding: 0 12px; } }
+@media (max-width:829px) {
+    .hiddenMenu { position: absolute; top: 10px; right: 18px; }
+    .hiddenMenu #menuOpen { position: relative; width: 42px; height: 42px; cursor: pointer; }
+    .hiddenMenu #menuOpen img { position: static; width: 32px; height: 32px; object-fit: contain; }
+    .menus { width: min(320px,88vw); height: 100dvh; transform: translateX(105%); overflow-y: auto; }
+    .menus ul { margin: 76px 26px 28px; }
+    .menus ul li { padding-bottom: 20px; }
+    .menus #menuClose { position: absolute; top: 15px; right: 15px; width: 44px; height: 44px; cursor: pointer; }
+    .menus .closeMenu { position: static; width: 36px; height: 36px; object-fit: contain; }
+    .headerImage .site-brand { top: 49px; margin-top: 0; }
+    footer .ftr1 { grid-template-columns: 1fr; gap: 12px; padding: 0 6px; box-sizing: border-box; }
+}
+@media (prefers-reduced-motion: reduce) { .menus, .navbar { transition: none; } }
+
+img { max-width: 100%; height: auto; }
+
+.headerImage::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.25), rgba(0,0,0,.5) 46%, rgba(0,0,0,.25)); pointer-events: none; }
+.headerImage .site-brand { z-index: 1; text-shadow: 0 1px 4px rgba(0,0,0,.85); }
+.headerImage .site-brand b { color: #FF7575; }
+.headerLogo { z-index: 2; }
+.navbar { z-index: 2; }
+.navbar.scrolled { z-index: 999; }
+@media(max-width:829px) { .hiddenMenu { z-index: 20; } }

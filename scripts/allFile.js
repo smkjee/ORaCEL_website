@@ -1,82 +1,30 @@
-const targetDiv = document.querySelector('.navbar');
-const redLine = document.querySelector('.redLine');
-        
-
-window.addEventListener('scroll', function() {
-    if (window.scrollY >= 203) {
-        targetDiv.classList.add('scrolled');
-        redLine.style.display = "none";
-    } else {
-        targetDiv.classList.remove('scrolled');
-        redLine.style.display = "block";
+(() => {
+    const navbar = document.querySelector('.navbar'), redLine = document.querySelector('.redLine');
+    if (navbar && redLine) window.addEventListener('scroll', () => {
+        const fixed = window.scrollY >= 203;
+        navbar.classList.toggle('scrolled',fixed);
+        redLine.style.display = fixed?'none':'block';
+    },{passive:true});
+    const menuOpen = document.getElementById('menuOpen'), menuClose = document.getElementById('menuClose'), hiddenMenu = document.querySelector('.menus');
+    if (menuOpen && menuClose && hiddenMenu) {
+        const close = () => { hiddenMenu.classList.remove('active'); hiddenMenu.inert=true; menuOpen.setAttribute('aria-expanded','false'); menuOpen.focus(); };
+        menuOpen.addEventListener('click', () => { hiddenMenu.inert=false; hiddenMenu.classList.add('active'); menuOpen.setAttribute('aria-expanded','true'); menuClose.focus(); });
+        menuClose.addEventListener('click',close);
+        document.addEventListener('keydown',e => {if(e.key==='Escape' && hiddenMenu.classList.contains('active'))close();});
     }
-});
-
-
-
-const menuOpen = document.getElementById('menuOpen');
-const menuClose = document.getElementById('menuClose');
-const hiddenMenu = document.querySelector('.menus');
-
-menuOpen.addEventListener('click', () => {
-  hiddenMenu.classList.add('active');
-});
-
-menuClose.addEventListener('click', () => {
-  hiddenMenu.classList.remove('active');
-});
-
-
-
-
-const reDrop = document.getElementById('reDrop');
-const reDropDiv = document.getElementById('reDropDiv');
-
-
-reDrop.addEventListener('mouseover', () => {
-  const rect = reDrop.getBoundingClientRect();
-  reDropDiv.style.position = "absolute";
-  reDropDiv.style.top = rect.bottom + window.scrollY + 2 + "px"; 
-  reDropDiv.style.left = rect.left + window.scrollX - 20 + "px"; 
-  reDropDiv.style.display = "block";
-});
-
-
-reDrop.addEventListener('mouseout', () => {
-  reDropDiv.style.display = "none";
-});
-
-reDropDiv.addEventListener('mouseover', () => {
-  reDropDiv.style.display = "block";
-});
-reDropDiv.addEventListener('mouseout', () => {
-  reDropDiv.style.display = "none";
-});
-
-
-
-const outTabs = document.querySelectorAll('.outpack'); 
-
-outTabs.forEach(outTabs => { 
-  const btn = outTabs.querySelector('.learnMore-btn'); 
-  const box = outTabs.querySelector('.slide-txtbox'); 
-
-  btn.addEventListener('click', () => { 
-    const isExpanded = box.classList.toggle('expanded'); 
-    btn.textContent = isExpanded ? 'Learn Less' : 'Learn More'; 
-  }); 
-});
-
-const facTabs = document.querySelectorAll('.facpack'); 
-
-facTabs.forEach(facTabs => { 
-  const btnA = facTabs.querySelector('.learnMore-btn-a'); 
-  const boxA = facTabs.querySelector('.slide-txtbox'); 
-
-  btnA.addEventListener('click', () => {
-    const isExpanded = boxA.classList.toggle('expanded');
-    btnA.style.textDecoration = isExpanded ? 'underline' : 'none';
-  });
-});
-
-
+    document.querySelectorAll('.outpack').forEach(tab => {
+        const btn=tab.querySelector('.learnMore-btn'), box=tab.querySelector('.slide-txtbox');
+        if(!btn||!box)return;
+        btn.setAttribute('aria-expanded','false');
+        btn.addEventListener('click', () => {const open=box.classList.toggle('expanded');btn.textContent=open?'Learn Less':'Learn More';btn.setAttribute('aria-expanded',String(open));});
+    });
+    function openLinkedInstrument() {
+        let id; try{id=decodeURIComponent(location.hash.slice(1));}catch{return}
+        const target=document.getElementById(id);
+        if(target && target.classList.contains('instrument-card')) {
+            const details=target.querySelector('details');if(details)details.open=true;
+        }
+    }
+    openLinkedInstrument();
+    window.addEventListener('hashchange',openLinkedInstrument);
+})();

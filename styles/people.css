@@ -1,160 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
-
-
-
-
-
-
-
-
-
-
-
-
-.topText{
-    display: block;
-    max-width: 1200px;
-    margin: auto;
-    font-size: 65px;
-    margin-top: 50px;
-    color: red;
-}
-
-
-.orangeLine{
-    max-width: 1200px;
-    height: 2px;
-    background-color: orange;
-    margin: auto;
-}
-
-
-.content h2{
-    font-size: 30px;
-    font-weight: 100;
-    max-width: 1200px;
-    margin: auto;
-    margin-top: 50px;
-}
-
-
-
-
-
-
-.cont1 h3{
-    font-size: 25px;
-    max-width: 1200px;
-    margin: auto;
-    margin-top: 25px;
-    margin-bottom: 25px;
-}
-
-.cont2{
-    background-color: rgb(36, 36, 36);
-    padding: 20px 0;
-}
-
-.cont2 h3{
-    font-size: 25px;
-    max-width: 1200px;
-    margin: auto;
-    margin-top: 25px;
-    margin-bottom: 25px;
-    color: white;
-}
-
-.packet{
-    display: flex;
-    flex-wrap: wrap;
-    max-width: 1200px;
-    justify-content: space-between;
-    margin: auto;
-}
-
-
-.infos {
-    position: relative;
-    max-width: 350px;
-    height: 550px;
-    margin: 20px auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center; 
-}
-
-.infos img {
-    width: 350px;
-    height: 350px;
-    object-fit: cover;
-    border-radius: 8px;
-}
-
-.infos a {
-  text-decoration: none;
-  font-size: 20px;
-  display: block;
-  margin: 15px 0;
-  text-align: center;
-  color: #007bff;
-  font-weight: bold;
-  padding: 0 10px;
-  transition: box-shadow 0.5s ease;
-}
-
-.infos a:hover {
-  box-shadow: inset 2px 0 #007bff, inset -2px 0 #007bff;
-}
-
-.cont1 .infos p{
-    font-size: 20px;
-}
-
-.cont2 .infos p{
-    font-size: 20px;
-    color: white;
-}
-
-
-
-@media (max-width: 1250px) {
-
-    .topText{
-        max-width: 90vw;
-        font-size: 55px;
-        margin-top: 30px;
-    }
-
-
-    .orangeLine{
-        max-width: 90vw;
-    }
-
-
-    .content h2{
-        font-size: 25px;
-        max-width: 90vw;
-        margin-top: 20px;
-    }
-
-
-
-
-
-
-    .cont1 h3{
-        max-width: 90vw;
-        margin-top: 15px;
-        margin-bottom: 15px;
-    }
-
-    .cont2{
-        padding: 10px 0;
-    }
-
-    .cont2 h3{
-        max-width: 90vw;
-        margin-top: 15px;
-        margin-bottom: 15px;
-    }
-}
+.topText { width: min(1200px, 92%); margin: 44px auto 0; }
+.orangeLine { width: min(1200px, 92%); margin: 12px auto 24px; }
+.people-intro { width: min(1200px, 92%); margin: 22px auto 36px; font-size: 18px; }
+.content .cont1, .content .cont2 { width: min(1200px, 92%); margin: 0 auto 48px; }
+.content .cont1 > h2, .content .cont2 > h2 { font-size: clamp(1.65rem, 3.2vw, 2rem); font-weight: 600; padding-bottom: 12px; margin-bottom: 20px; border-bottom: 1px solid #DDE1E5; }
+.packet { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 22px; align-items: stretch; }
+.member-card { min-width: 0; display: flex; flex-direction: column; background: white; border: 1px solid #DFE3E7; border-radius: 7px; overflow: hidden; box-shadow: 0 3px 12px rgba(33,37,41,.06); }
+.member-card img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: center 35%; display: block; background: #F1F3F5; }
+.member-body { flex: 1; display: flex; flex-direction: column; padding: 16px; }
+.member-body h3 { font-size: 21px; font-weight: 600; line-height: 1.25; margin: 0 0 8px; }
+.member-body h3 a { color: #212529; text-decoration: none; }
+.member-body h3 a:hover { color: #A90000; text-decoration: underline; }
+.member-role { font-size: 16px; color: #343A40; line-height: 1.5; margin-bottom: 5px; }
+.member-affiliation { font-size: 15px; color: #525D67; line-height: 1.5; margin-bottom: 14px; }
+.member-links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 6px 15px; padding-top: 12px; border-top: 1px solid #E2E5E9; }
+.member-links a { font-size: 14px; color: #A90000; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1000px) { .packet { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media (max-width: 740px) { .packet { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; } .member-body { padding: 12px; } }
+@media (max-width: 420px) { .packet { grid-template-columns: 1fr; } .member-card img { aspect-ratio: 5/4; } }

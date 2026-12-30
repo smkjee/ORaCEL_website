@@ -530,7 +530,7 @@ footer p { overflow-wrap: anywhere; }
 @media (max-width:829px) {
     .hiddenMenu { position: absolute; top: 10px; right: 18px; }
     .hiddenMenu #menuOpen { position: relative; width: 42px; height: 42px; cursor: pointer; }
-    .hiddenMenu #menuOpen img { position: static; width: 32px; height: 32px; object-fit: contain; }
+    .hiddenMenu #menuOpen .menu-icon { display: block; width: 22px; height: 2px; color: var(--scientific-navy); background: currentColor; border-radius: 1px; box-shadow: 0 -7px 0 currentColor, 0 7px 0 currentColor; }
     .menus { width: min(320px,88vw); height: 100dvh; transform: translateX(105%); overflow-y: auto; }
     .menus ul { margin: 76px 26px 28px; }
     .menus ul li { padding-bottom: 20px; }
@@ -616,7 +616,7 @@ header {
         display: grid;
         place-items: center;
     }
-    .hiddenMenu #menuOpen img, .menus .closeMenu { filter: brightness(0); }
+    .menus .closeMenu { filter: brightness(0); }
     .menus { background: #fff; box-shadow: -5px 0 24px rgba(0,0,0,.14); }
     .menus ul li a { color: #28343d; }
     .hiddenMenu .active { color: #B30000; font-weight: 700; }

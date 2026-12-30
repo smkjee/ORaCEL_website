@@ -657,3 +657,26 @@ h1 > *, h2 > *, h3 > *, .site-brand b, .footer-brand strong { font-family: inher
 @media (min-width: 830px) {
     html { scroll-padding-top: 60px; }
 }
+
+/* Show more of the molecular artwork without stretching the 1500px source on wide screens. */
+header {
+    --banner-height: clamp(250px,24vw,300px);
+    height: calc(var(--banner-height) + 56px);
+    background: var(--scientific-ice);
+}
+.headerImage {
+    width: min(1200px,92%);
+    height: var(--banner-height);
+    margin-inline: auto;
+}
+.headerImage img { object-position: center 46%; }
+.headerLogo { left: max(20px,calc((100% - min(1200px,92%)) / 2 + 20px)); }
+.navbar { top: var(--banner-height); }
+.navbar.scrolled { top: 0; }
+.redLine { top: calc(var(--banner-height) + 55px); }
+@media (max-width: 829px) {
+    header { --banner-height: 200px; height: calc(var(--banner-height) + 1px); }
+    .headerImage { width: 100%; }
+    .headerLogo { left: 16px; }
+    .redLine { top: var(--banner-height); }
+}

@@ -34,7 +34,8 @@
     function sync() {
         clearInterval(timer);
         timer = null;
-        toggle.textContent = playing ? 'Pause' : 'Play';
+        toggle.dataset.playing = String(playing);
+        toggle.title = playing ? 'Pause slideshow' : 'Play slideshow';
         toggle.setAttribute('aria-label', playing ? 'Pause slideshow' : 'Play slideshow');
         if (playing && !pausedByHover && !document.hidden) timer = setInterval(() => show(index+1),6500);
     }

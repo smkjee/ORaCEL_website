@@ -1,4 +1,43 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Roboto+Condensed:wght@500;600;700&display=swap');
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(fonts/inter-greek.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(fonts/inter-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url(fonts/inter-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(fonts/montserrat-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(fonts/montserrat-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 
 
 
@@ -24,7 +63,7 @@
 *{
     margin: 0;
     padding: 0;
-    font-family: 'Roboto', Arial, sans-serif;
+    font-family: var(--scientific-body);
 }
 
 
@@ -66,7 +105,7 @@ header{
     text-align: center;
     top: 50px;
     font-weight: 700;
-    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-family: var(--scientific-heading);
     line-height: 1.14;
 }
 
@@ -309,7 +348,7 @@ footer p a:hover{
         font-size: clamp(1.65rem, 3.4vw, 3rem);
         margin-top: 20px;
     font-weight: 700;
-    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-family: var(--scientific-heading);
     line-height: 1.14;
 }
 }
@@ -320,7 +359,7 @@ footer p a:hover{
     .headerImage .site-brand{
         font-size: clamp(1.65rem, 3.4vw, 3rem);
     font-weight: 700;
-    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-family: var(--scientific-heading);
     line-height: 1.14;
 }
 
@@ -396,7 +435,7 @@ footer p a:hover{
     .headerImage .site-brand{
         font-size: clamp(1.65rem, 3.4vw, 3rem);
     font-weight: 700;
-    font-family: 'Roboto Condensed', 'Roboto', Arial, sans-serif;
+    font-family: var(--scientific-heading);
     line-height: 1.14;
 }
 
@@ -535,7 +574,7 @@ header {
     padding: 11px 24px;
     border-radius: 4px;
     color: #212529;
-    background: rgba(255,255,255,.94);
+    background: rgba(255,255,255,.77);
     font-size: clamp(1.65rem,3.4vw,3rem);
     text-shadow: none;
 }
@@ -582,4 +621,39 @@ header {
     .menus ul li a { color: #28343d; }
     .hiddenMenu .active { color: #B30000; font-weight: 700; }
     .redLine { top: 200px; }
+}
+
+/* Scientific palette and type system, retaining the original AS banner and navigation. */
+:root {
+    --scientific-heading: Montserrat, 'Segoe UI', Arial, sans-serif;
+    --scientific-body: Inter, 'Segoe UI', Arial, sans-serif;
+    --scientific-navy: #102a43;
+    --scientific-ice: #eff8fc;
+    --scientific-blue: #006da4;
+    --scientific-line: #dce6ec;
+    --ink: #25313c;
+}
+body { font-family: var(--scientific-body); color: var(--ink); }
+h1, h2, h3, .site-brand, .instrument-title, .footer-brand {
+    font-family: var(--scientific-heading);
+}
+h1 > *, h2 > *, h3 > *, .site-brand b, .footer-brand strong { font-family: inherit; }
+.topText { color: var(--scientific-navy); letter-spacing: -.04em; }
+.headerImage .site-brand {
+    color: var(--scientific-navy);
+    font-size: clamp(1.55rem,2.9vw,2.65rem);
+    letter-spacing: -.035em;
+    line-height: 1.18;
+}
+.headerImage .site-brand b { color: #B30000; }
+.navbar li a, .menus ul li a { color: var(--scientific-navy); font-weight: 600; }
+.navbar .active, .navbar .inactive:hover, .hiddenMenu .active { color: #B30000; }
+.navbar, .navbar.scrolled { border-bottom-color: var(--scientific-line); }
+.navbar.scrolled { border-bottom-color: #CC0000; }
+.content .facility-jump a, .content .instrument-description { background-color: var(--scientific-ice); }
+@media (max-width: 829px) {
+    .headerImage .site-brand { font-size: clamp(1.35rem,3.7vw,2rem); }
+}
+@media (min-width: 830px) {
+    html { scroll-padding-top: 60px; }
 }

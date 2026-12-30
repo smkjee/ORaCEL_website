@@ -658,25 +658,31 @@ h1 > *, h2 > *, h3 > *, .site-brand b, .footer-brand strong { font-family: inher
     html { scroll-padding-top: 60px; }
 }
 
-/* Show more of the molecular artwork without stretching the source on wide screens. */
+/* Full-bleed, shallow banner, using the original high-resolution artwork. */
 header {
-    --banner-height: clamp(250px,24vw,300px);
+    --banner-height: clamp(185px,14.5vw,230px);
     height: calc(var(--banner-height) + 56px);
-    background: var(--scientific-ice);
+    background: #fff;
 }
 .headerImage {
-    width: min(1200px,92%);
+    width: 100%;
     height: var(--banner-height);
-    margin-inline: auto;
+    margin: 0;
 }
-.headerImage img { object-position: center 46%; }
-.headerLogo { left: max(20px,calc((100% - min(1200px,92%)) / 2 + 20px)); }
+.headerImage img { object-fit: cover; object-position: center 49%; }
+.headerImage .site-brand {
+    bottom: 12px;
+    font-size: clamp(1.55rem,2.65vw,2.45rem);
+    padding: 9px 20px;
+    background: rgba(255,255,255,.79);
+}
+.headerLogo { left: clamp(18px,2.5vw,44px); }
 .navbar { top: var(--banner-height); }
 .navbar.scrolled { top: 0; }
 .redLine { top: calc(var(--banner-height) + 55px); }
 @media (max-width: 829px) {
-    header { --banner-height: 200px; height: calc(var(--banner-height) + 1px); }
-    .headerImage { width: 100%; }
+    header { --banner-height: clamp(160px,25vw,185px); height: calc(var(--banner-height) + 1px); }
     .headerLogo { left: 16px; }
+    .headerImage .site-brand { font-size: clamp(1.25rem,3.6vw,1.8rem); padding: 9px 12px; bottom: 10px; }
     .redLine { top: var(--banner-height); }
 }

@@ -854,3 +854,18 @@
 
 /* Keep faces in view in the new laboratory slideshow photographs. */
 .slides img.slide-lab-photo { object-position: center 22%; }
+
+/* Airy section backgrounds while keeping the original AS photo-card layout. */
+.cont2, .cont4 {
+    background-color: #f5f8fa;
+    color: #212529;
+    border-block: 1px solid #e5ebef;
+}
+.cont2 > h2, .cont4 > .home-section-title { color: #212529; }
+.cont2 > p, .cont4 > p { color: #343a40; }
+/* Keep photo titles legible without applying a heavy wash to the upper image. */
+.imgInfo {
+    background: linear-gradient(to top, rgba(0,0,0,.86), rgba(0,0,0,.61) 24%, rgba(0,0,0,.1) 52%, transparent 68%);
+}
+.takeTour { min-height: 125px; }
+.takeTour h2::after { content: " \2192"; }

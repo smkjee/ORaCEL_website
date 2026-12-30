@@ -511,3 +511,75 @@ img { max-width: 100%; height: auto; }
 .navbar { z-index: 2; }
 .navbar.scrolled { z-index: 999; }
 @media(max-width:829px) { .hiddenMenu { z-index: 20; } }
+
+/* AS-style banner: original artwork at full brightness, with light navigation. */
+header {
+    height: 266px;
+    background: #fff;
+}
+.blackThick { display: none; }
+.headerImage { height: 210px; }
+.headerImage img {
+    display: block;
+    height: 100%;
+    opacity: 1;
+    object-position: center 48%;
+}
+.headerImage::after { display: none; }
+.headerImage .site-brand {
+    inset: auto auto 15px 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: calc(100% - 48px);
+    margin: 0;
+    padding: 11px 24px;
+    border-radius: 4px;
+    color: #212529;
+    background: rgba(255,255,255,.94);
+    font-size: clamp(1.65rem,3.4vw,3rem);
+    text-shadow: none;
+}
+.headerImage .site-brand b { color: #CC0000; }
+.headerLogo { top: 12px; left: 30px; width: 132px; }
+.navbar, .navbar.scrolled {
+    background: #fff;
+    box-sizing: border-box;
+    justify-content: center;
+    border-bottom: 1px solid #e3e7eb;
+    transition: none;
+}
+.navbar { top: 210px; }
+.navbar.scrolled {
+    top: 0;
+    border-bottom: 2px solid #CC0000;
+    box-shadow: 0 3px 12px rgba(33,37,41,.08);
+}
+.navbar li a { color: #28343d; }
+.navbar .active, .navbar .inactive:hover {
+    color: #B30000;
+    text-decoration-color: #CC0000;
+}
+.redLine { top: 265px; height: 1px; }
+@media (max-width: 829px) {
+    header { height: 201px; }
+    .headerImage { height: 200px; }
+    .headerLogo { left: 16px; top: 12px; width: 112px; }
+    .headerImage .site-brand {
+        bottom: 12px;
+        max-width: calc(100% - 28px);
+        padding: 12px 15px;
+        font-size: clamp(1.5rem,3.9vw,2.2rem);
+    }
+    .hiddenMenu { top: 12px; right: 16px; }
+    .hiddenMenu #menuOpen {
+        background: #fff;
+        border-radius: 5px;
+        display: grid;
+        place-items: center;
+    }
+    .hiddenMenu #menuOpen img, .menus .closeMenu { filter: brightness(0); }
+    .menus { background: #fff; box-shadow: -5px 0 24px rgba(0,0,0,.14); }
+    .menus ul li a { color: #28343d; }
+    .hiddenMenu .active { color: #B30000; font-weight: 700; }
+    .redLine { top: 200px; }
+}

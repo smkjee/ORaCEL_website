@@ -1,7 +1,7 @@
 (() => {
     const navbar = document.querySelector('.navbar'), redLine = document.querySelector('.redLine');
     if (navbar && redLine) window.addEventListener('scroll', () => {
-        const fixed = window.scrollY >= 203;
+        const fixed = window.scrollY >= document.querySelector('.headerImage').offsetHeight;
         navbar.classList.toggle('scrolled',fixed);
         redLine.style.display = fixed?'none':'block';
     },{passive:true});
